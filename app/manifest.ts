@@ -21,6 +21,14 @@ export default function manifest(): MetadataRoute.Manifest {
         type: "image/png",
         purpose: "any",
       },
+      {
+        // Padded so the K sits inside Android's safe zone; without a maskable
+        // icon Chrome shrinks the "any" icon into a circle itself.
+        src: "/icon-maskable-512.png",
+        sizes: "512x512",
+        type: "image/png",
+        purpose: "maskable",
+      },
     ],
   };
 }
